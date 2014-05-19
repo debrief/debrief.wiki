@@ -1,0 +1,105 @@
+Work in progress!!!
+
+
+Setup your environment
+
+    You'll need an 3.x version of Eclipse IDE for Java EE Developers. Download and install it
+    Open Eclipse
+    Create a suitable workspace
+    You now need to install E-Git. Go to Help/Install New Software, search for "git". There will be a long pause, then you'll be able to download it.
+    If you're running Juno (3.8) then you'll also need to download/install the Graphical Editing Framework (GEF) SDK, in order to get the Draw2d libraries necessary for the ASSET vessel monitor. You will also have to install the "Eclipse XML Editors and Tools" feature, to get XML schema support.
+    You may have to restart Eclipse, that's ok.
+
+Get Debrief
+
+    Now select File/Import and find Git/Projects from Git
+    If you've been given your own repo, please use that. If not, here's a read-only URL for the trunk: https://ianmayo@bitbucket.org/ianmayo/debrief.git
+    Now clone the repo to your machine
+    'master' is the working branch to clone  (correction - in Jan 2012 we're using BR_4000)
+    The clone will take a while, there are probably a couple of hundred Meg in there
+    Once the clone is complete,  navigate down into the "trunk" leaf of the folder tree, then select "Import Existing Projects"
+
+Do first build
+
+    It's worth starting with a Project/Clean... 
+    The project stores a pair of settings files for Eclipse Code Formatter and Eclipse Cleanup Preferences, these are in the top level Contribs folder.  It would be wise to go into Eclipse preferences and import these two files. This will prevent unnecessary code modification caused by different curly brace settings.
+    Now open Debrief.Product from org.mwc.debrief.core
+    From the bottom-left of the product pane select "Launch an Eclipse application"
+    If the app fails to load, select Run/Run Configurations, navigate to "Plug-ins" tab, and click on "Add required plugins".
+    Then Apply/Run  (this fix only needs to be run once)
+
+Run through the tutorial
+
+Note: normal Debrief users start the tutorial from an installed copy of Debrief.  As a developer, you'll probably be working with a copy of Debrief direct from the Eclipse IDE.  So, you won't have the 'sample-data' folder in your installation root.  The sample data is contained in the source-set at:
+/trunk/org.mwc.cmap.combined.feature/root_installs/sample_data 
+
+    Debrief has an in-built self-teach tutorial
+    On first opening, the app should show the welcome view.  If it doesn't, select Welcome from the Help menu
+    From the Welcome view, select the "Tutorials" page
+    Now scroll down the page and select "A Debrief walkthrough" under "Finding your sea legs in Debrief NG". 
+    Now work through the cheat-sheets.  On completion it's probably worth you doing the "Using Debrief in analysis" cheat-sheet from the same page.
+
+Once the cheat-sheets are complete, you're a qualified Debrief user ;-)  You're now ready to become a Debrief developer.
+Performing a release
+- Install Apache Maven version 3.0.x ( from http://maven.apache.org/download.cgi). Currently (Oct 2013),  Maven 3.1 doesn't work because of bughttps://bugs.eclipse.org/bugs/show_bug.cgi?id=406056.
+
+Note for Ian: until Maven 3.1 works, use this command line call:
+
+ ~/Downloads/apache-maven-3.0.5/bin/mvn clean verify -DskipTests
+
+
+- clone Debrief git repository
+
+- call:
+
+mvn clean verify -DskipTests
+
+It will create update site in org.mwc.site/target and RCP applications for Linux 32-bit and 64 bit, Windows 32-bit and 64 bit, and Mac Cacao 64-bit in org.mwc.product/target/products.
+
+-DskipTests is currently obliged in order to tycho skip tests that currently fails. You can also try:
+
+mvn clean verify -fae
+
+It will run tests, and, no matter if they fails, continue to build update site, RCP apps.
+
+Note: When you update version of some plugin you also have to update version in pom.xml or call (before committing):
+
+mvn org.eclipse.tycho:tycho-versions-plugin:update-pom
+
+Running the test suite
+You need only to call:
+
+mvn clean verify
+
+or
+
+mvn clean verify -fae
+
+Note: Unit tests are spread sporadically across the sources.  A class is provided that finds and runs all tests.  The AllTests.java class, found in org.mwc.debrief.test does this. To run it, right-click on the AllTests class in the Outline window (or the Package Explorer when in Java perspective), and select Run As > Junit test.
+Yes, some of the tests fail (June 2013).   The failing tests will be resolved as a background task.
+Formal Release
+Making a formal build consists of these steps:
+
+    find the Git update that represents the last formal build (when the versions were updated)
+    select that, then ctrl-shift the newest trunk release
+    SourceTree will show the deltas over that period
+    for each Plugin in the listing, increment the META-INF version number
+    also update the combined.feature files if any of their plugins were updated
+    update the product version in org.mwc.product
+    update the about.mappings in org.mwc.debrief.core
+    run the Maven update POM task
+    run the Maven build task
+    create a git tag on the version: stable_20140430_290
+    burn the build to a CD for up the hill, include the date and version number on the CD
+    rename the built zip files to include today's date
+    upload the zip files one at a time to SourceForge
+
+Maven Tasks as Eclipse external task
+Maven update versions
+Location:    /Volumes/Sys_Slow/NoBackup/Downloads/apache-maven-3.0.5/bin/mvn
+Working Directory:  /Users/ian/git/deb_38_trial/trunk
+Arguments:   org.eclipse.tycho:tycho-versions-plugin:update-pom
+Maven build
+Location:    /Volumes/Sys_Slow/NoBackup/Downloads/apache-maven-3.0.5/bin/mvn
+Working Directory:  /Users/ian/git/deb_38_trial/trunk
+Arguments:   clean verify -DskipTests
