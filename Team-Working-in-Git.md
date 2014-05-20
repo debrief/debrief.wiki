@@ -1,4 +1,4 @@
- ### Requirements
+**Requirements**
 
     Git - http://git-scm.com/
     account on github.com - https://github.com/
@@ -19,9 +19,9 @@ Replace "pecko" with your github username that you will see in your Debrief page
 ### 2. Clone your repository
 
 
-cd ~ // you can use some directory
-git clone git@github.com:<YOUR_USERNAME>/debrief.git
-cd debrief
+`cd ~ // you can use some directory`
+`git clone git@github.com:<YOUR_USERNAME>/debrief.git`
+`cd debrief`
 
 Notice: it is your repository containing your username in the URL.
 
@@ -29,7 +29,7 @@ Notice: it is your repository containing your username in the URL.
 
 This step is obliged in order to sync your repository with main debrief repository
 
-git remote add upstream git@github.com:IanMayo/debrief.git
+`git remote add upstream git@github.com:IanMayo/debrief.git`
 
 The upstream reference is usual, but you can select some other valid reference.
 
@@ -40,8 +40,8 @@ Notice: You enter the URL of main repository here containing IanMayo, but not yo
 
 From your local repository enter:
 
-git fetch upstream
-git push origin
+`git fetch upstream`
+`git push origin`
 
 The push updates your forked repository.
 Steps 1-4 are done only once (beside you move to other local machine)
@@ -51,7 +51,7 @@ Steps 1-4 are done only once (beside you move to other local machine)
 
 If you want add a new Debrief feature or fix a ticket, you would start with creating a new branch:
 
-git checkout -b myfeature
+`git checkout -b myfeature`
 
 You can use this command even you forget it and makes some change in your master branch (if you don't commit it).
 
@@ -61,24 +61,24 @@ You can use this command even you forget it and makes some change in your master
 
 Enter the following in your myfeature branch
 
-git commit -a -m "My Feature"
+`git commit -a -m "My Feature"`
 
 **5.4 Rebasing/syncing**
 
 The main tree can be changed during your coding. You have to rebase.
 
-git checkout master
-git pull --rebase upstream master // your remote reference is upstream
-git fetch upstream // update tags from main repo
-git push origin
-git checkout myfeature
-git rebase master
+`git checkout master`
+`git pull --rebase upstream master // your remote reference is upstream`
+`git fetch upstream // update tags from main repo`
+`git push origin`
+`git checkout myfeature`
+`git rebase master`
 
 If there is a conflict you have to fix it.
 
 **5.5 Push your branch**
 
-git push origin myfeature
+`git push origin myfeature`
 
 ### 6. Creating the PR
 
@@ -92,15 +92,15 @@ git push origin myfeature
 
 **7.1 commit all new changes**
 
-git commit -a -m "A new request"
+`git commit -a -m "A new request"`
 or add in existing commit
-git commit -a --amend
+`git commit -a --amend`
 
 **7.2 push branch**
 
-git push origin
+`git push origin`
 or
-git push origin -f // if you change existing commit
+`git push origin -f` // if you change existing commit
 
 **7.3 repeat the procedure 6.**
 The PR will be updated automatically on github.
@@ -110,18 +110,18 @@ The PR will be updated automatically on github.
 
 You should enter these commands periodically:
 
-git checkout master
-git pull --rebase upstream master // your remote reference is upstream
-git fetch upstream // update tags from main repo
-git push origin
+`git checkout master`
+`git pull --rebase upstream master` // your remote reference is upstream
+`git fetch upstream` // update tags from main repo
+`git push origin`
 
 Now you can rebase your outstanding branches and update the PRs.
 
 When your PR has been merged, you can safely remove corresponding branch in local and remote repository.
 
-git branch -d <branch_name> //remove local branch (or git branch -D <branch_name>)
+`git branch -d <branch_name>` //remove local branch (or git branch -D <branch_name>)
 
-git push origin <branch_name> // remove remote branch
+`git push origin :<branch_name>` // remove remote branch
 
 ### 9. Working with pull request
 
@@ -130,8 +130,8 @@ git push origin <branch_name> // remove remote branch
 The "SomeUser" user creates branch hotfix against master in its fork 'https://github.com/SomeUser/debrief.git' and create pull request.
 We can review it in the following way:
 
-git checkout -b review-hotfix master // review-hotfix can be some name
-git pull https://github.com/SomeUser/debrief.git hotfix
+`git checkout -b review-hotfix master `// review-hotfix can be some name
+`git pull https://github.com/SomeUser/debrief.git hotfix`
 
 Reviewing the PR ...
 
@@ -139,9 +139,10 @@ Reviewing the PR ...
 
 If the PR created in step 9.2 is fine, you can merge the PR.
 
-git checkout master
-git merge review-hotfix 
+`git checkout master`
+`git merge review-hotfix` 
 
-// or 'git merge --no-ff review-hotfix', but it will create one additional commit (merge branch XXX)
+or `git merge --no-ff review-hotfix`, but it will create one additional commit (merge branch XXX)
 
-git push origin master 
+`git push origin master` 
+
