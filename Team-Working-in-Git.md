@@ -4,7 +4,7 @@ Work in progress!!!
  Requirements
 
     Git - http://git-scm.com/
-    account on bitbucket.org - https://bitbucket.org/
+    account on github.com - https://github.com/
     eclipse http://eclipse.org
 
 In order to contribute to Debrief you should follow next steps:
@@ -13,20 +13,20 @@ In order to contribute to Debrief you should follow next steps:
 
  
 
-    enter https://bitbucket.org/ianmayo/debrief in your browser
-    sign-in to bitbucket
+    enter https://github.com/IanMayo/debrief in your browser
+    sign-in to github
     click the Fork button
-    you can accept defaults in the "Fork ianmayo / Debrief" page and click the "Fork Repository" button
+    you can accept defaults in the "Fork IanMayo/debrief" page and click the "Fork Repository" button
 
  
-You will get your copy of the main Debrief repository with SSH URL as: git@bitbucket.org:haris_peco/debrief.git
-Replace "haris_peco" with your bitbucket username that you will see in your Debrief page (https://bitbucket.org/<YOUR_USERNAME>/debrief)
+You will get your copy of the main Debrief repository with SSH URL as: git@github.com:pecko/debrief.git
+Replace "pecko" with your github username that you will see in your Debrief page (git@github.com:<YOUR_USERNAME>/debrief.git)
 
 2. Clone your repository
 
 
 cd ~ // you can use some directory
-git clone git@bitbucket.org:<YOUR_USERNAME>/debrief.git
+git clone git@github.com:<YOUR_USERNAME>/debrief.git
 cd debrief
 
 Notice: it is your repository containing your username in the URL.
@@ -35,11 +35,11 @@ Notice: it is your repository containing your username in the URL.
 
 This step is obliged in order to sync your repository with main debrief repository
 
-git remote add upstream git@bitbucket.org:ianmayo/debrief.git
+git remote add upstream git@github.com:IanMayo/debrief.git
 
 The upstream reference is usual, but you can select some other valid reference.
 
-Notice: You enter the URL of main repository here containing ianmayo, but not your username.
+Notice: You enter the URL of main repository here containing IanMayo, but not your username.
 
 4. Fetch upstream repository
 
@@ -88,8 +88,8 @@ git push origin myfeature
 
 6. Creating the PR
 
-    go to on your bitbucket Debrief page and select Pull Request
-    select your branch and main repository branch (usually ianmayo/debrief)
+    go to on your github Debrief page and select Pull Request
+    select your branch and main repository branch (usually IanMayo/debrief)
     click Create Pull Request
 
 
@@ -109,8 +109,7 @@ or
 git push origin -f // if you change existing commit
 
 7.3 repeat the procedure 6.
-You will see the message "An existing pull request will be updated" at "Create pull request" page on bitbucket.
-
+The PR will be updated automatically on github.
 
 8. Sync with main repository
 
