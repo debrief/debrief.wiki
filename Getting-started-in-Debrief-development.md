@@ -1,6 +1,3 @@
-Work in progress!!!
-
-
 ## Setup your environment
 
 * You'll need an 3.x version of Eclipse IDE for Java EE Developers. Download and install it
