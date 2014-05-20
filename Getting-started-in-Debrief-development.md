@@ -13,17 +13,17 @@ Work in progress!!!
 ## Get Debrief
 
 * Now select File/Import and find Git/Projects from Git
-* If you've been given your own repo, please use that. If not, here's a read-only URL for the trunk: https://ianmayo@bitbucket.org/ianmayo/debrief.git
-* Now clone the repo to your machine
+* If you've been given your own repository, please use that. If not, here's a read-only URL for the master: https://github.com/IanMayo/debrief
+* Now clone the repository to your machine
 * 'master' is the working branch to clone  (correction - in Jan 2012 we're using BR_4000)
 * The clone will take a while, there are probably a couple of hundred Meg in there
-*  Once the clone is complete,  navigate down into the "trunk" leaf of the folder tree, then select "Import Existing Projects"
+*  Once the clone is complete,  navigate down into the root folder tree, then select "Import Existing Projects"
 
 ## Do first build
 
 * It's worth starting with a Project/Clean... 
-* The project stores a pair of settings files for Eclipse Code Formatter and Eclipse Cleanup Preferences, these are in the top level Contribs folder.  It would be wise to go into Eclipse preferences and import these two files. This will prevent unnecessary code modification caused by different curly brace settings.
-* Now open Debrief.Product from org.mwc.debrief.core
+* The project stores a pair of settings files for Eclipse Code Formatter and Eclipse Cleanup Preferences, these are in the top level contribs folder.  It would be wise to go into Eclipse preferences and import these two files. This will prevent unnecessary code modification caused by different curly brace settings.
+* Now open debriefng.product from org.mwc.debrief.core
 * From the bottom-left of the product pane select "Launch an Eclipse application"
 * If the app fails to load, select Run/Run Configurations, navigate to "Plug-ins" tab, and click on "Add required plugins".
 * Then Apply/Run  (this fix only needs to be run once)
@@ -46,12 +46,11 @@ Once the cheat-sheets are complete, you're a qualified Debrief user ;-)  You're 
 * Install Apache Maven version 3.0.x ( from http://maven.apache.org/download.cgi). Currently (Oct 2013),  Maven 3.1 doesn't work because of bughttps://bugs.eclipse.org/bugs/show_bug.cgi?id=406056.
 * Note for Ian: until Maven 3.1 works, use this command line call:  `~/Downloads/apache-maven-3.0.5/bin/mvn clean verify -DskipTests`
 * clone Debrief git repository
-* call:  `mvn clean verify -DskipTests`
+* call:  `mvn clean verify` or `mvn clean verify -DskipTests`
 
 It will create update site in org.mwc.site/target and RCP applications for Linux 32-bit and 64 bit, Windows 32-bit and 64 bit, and Mac Cacao 64-bit in org.mwc.product/target/products.
 
-* DskipTests is currently obliged in order to tycho skip tests that currently fails. You can also try: 
-`mvn clean verify -fae`
+* You can also try: `mvn clean verify -fae`
 
 It will run tests, and, no matter if they fails, continue to build update site, RCP apps.
 
@@ -68,9 +67,7 @@ or
 
 `mvn clean verify -fae`
 
-Note: Unit tests are spread sporadically across the sources.  A class is provided that finds and runs all tests.  The AllTests.java class, found in org.mwc.debrief.test does this. To run it, right-click on the AllTests class in the Outline window (or the Package Explorer when in Java perspective), and select Run As > Junit test.
-
-Yes, some of the tests fail (June 2013).   The failing tests will be resolved as a background task.
+Note: Unit tests are spread sporadically across the sources.  To run it, right-click on the org.mwc.debrief.test project in the Package Explorer/Project Explorer view and select Run As>JUnit Test and /or right-click on the org.mwc.debrief.test2 project and select Run As>JUnit Plugin Test.
 
 ## Formal Release
 
