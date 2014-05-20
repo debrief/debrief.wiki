@@ -129,4 +129,5 @@ git push origin <branch_name> // remove remote branch
 ### 9. Working with pull request
 
 **9.1 Reviewing pull request**
+
 **9.2 Merging pull request **
