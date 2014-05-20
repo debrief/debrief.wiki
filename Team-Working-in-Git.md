@@ -1,6 +1,3 @@
-**Work in progress!!!**
-
-
  ### Requirements
 
     Git - http://git-scm.com/
@@ -143,5 +140,8 @@ Reviewing the PR ...
 If the PR created in step 9.2 is fine, you can merge the PR.
 
 git checkout master
-git merge review-hotfix // or 'git merge --no-ff review-hotfix', but it will create one additional commit (merge branch XXX)
+git merge review-hotfix 
+
+// or 'git merge --no-ff review-hotfix', but it will create one additional commit (merge branch XXX)
+
 git push origin master 
