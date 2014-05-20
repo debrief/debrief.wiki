@@ -91,10 +91,12 @@ Making a formal build consists of these steps:
 * upload the zip files one at a time to SourceForge
 
 ## Maven Tasks as Eclipse external task
+
 ### Maven update versions
 * Location:    `/Volumes/Sys_Slow/NoBackup/Downloads/apache-maven-3.0.5/bin/mvn`
 * Working Directory:  `/Users/ian/git/deb_38_trial/trunk`
 * Arguments:   `org.eclipse.tycho:tycho-versions-plugin:update-pom`
+
 ### Maven build
 * Location:   ` /Volumes/Sys_Slow/NoBackup/Downloads/apache-maven-3.0.5/bin/mvn`
 * Working Directory: ` /Users/ian/git/deb_38_trial/trunk`
