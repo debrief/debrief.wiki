@@ -130,4 +130,18 @@ git push origin <branch_name> // remove remote branch
 
 **9.1 Reviewing pull request**
 
-**9.2 Merging pull request **
+The "SomeUser" user creates branch hotfix against master in its fork 'https://github.com/SomeUser/debrief.git' and create pull request.
+We can review it in the following way:
+
+git checkout -b review-hotfix master // review-hotfix can be some name
+git pull https://github.com/SomeUser/debrief.git hotfix
+
+Reviewing the PR ...
+
+**9.2 Merging pull request**
+
+If the PR created in step 9.2 is fine, you can merge the PR.
+
+git checkout master
+git merge review-hotfix // or 'git merge --no-ff review-hotfix', but it will create one additional commit (merge branch XXX)
+git push origin master 
