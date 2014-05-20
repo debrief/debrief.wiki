@@ -123,6 +123,11 @@ git push origin
 
 Now you can rebase your outstanding branches and update the PRs.
 
+9. Working with pull request
+
+9.1 Reviewing pull request
+9.2 Merging pull request 
+
 When your PR has been merged, you can safely remove corresponding branch in local and remote repository.
 
 git branch -d <branch_name> //remove local branch (or git branch -D <branch_name>)
