@@ -19,8 +19,10 @@ Replace "pecko" with your github username that you will see in your Debrief page
 ### 2. Clone your repository
 
 
-`cd ~ // you can use some directory`
+`cd ~` // you can use some directory
+
 `git clone git@github.com:<YOUR_USERNAME>/debrief.git`
+
 `cd debrief`
 
 Notice: it is your repository containing your username in the URL.
@@ -41,6 +43,7 @@ Notice: You enter the URL of main repository here containing IanMayo, but not yo
 From your local repository enter:
 
 `git fetch upstream`
+
 `git push origin`
 
 The push updates your forked repository.
@@ -68,10 +71,15 @@ Enter the following in your myfeature branch
 The main tree can be changed during your coding. You have to rebase.
 
 `git checkout master`
-`git pull --rebase upstream master // your remote reference is upstream`
-`git fetch upstream // update tags from main repo`
+
+`git pull --rebase upstream master` // your remote reference is upstream
+
+`git fetch upstream` // update tags from main repo
+
 `git push origin`
+
 `git checkout myfeature`
+
 `git rebase master`
 
 If there is a conflict you have to fix it.
@@ -93,26 +101,33 @@ If there is a conflict you have to fix it.
 **7.1 commit all new changes**
 
 `git commit -a -m "A new request"`
+
 or add in existing commit
+
 `git commit -a --amend`
 
 **7.2 push branch**
 
 `git push origin`
+
 or
+
 `git push origin -f` // if you change existing commit
 
 **7.3 repeat the procedure 6.**
+
 The PR will be updated automatically on github.
 
 ### 8. Sync with main repository
 
-
 You should enter these commands periodically:
 
 `git checkout master`
+
 `git pull --rebase upstream master` // your remote reference is upstream
+
 `git fetch upstream` // update tags from main repo
+
 `git push origin`
 
 Now you can rebase your outstanding branches and update the PRs.
@@ -130,7 +145,8 @@ When your PR has been merged, you can safely remove corresponding branch in loca
 The "SomeUser" user creates branch hotfix against master in its fork 'https://github.com/SomeUser/debrief.git' and create pull request.
 We can review it in the following way:
 
-`git checkout -b review-hotfix master `// review-hotfix can be some name
+`git checkout -b review-hotfix master` // review-hotfix can be some name
+
 `git pull https://github.com/SomeUser/debrief.git hotfix`
 
 Reviewing the PR ...
@@ -140,6 +156,7 @@ Reviewing the PR ...
 If the PR created in step 9.2 is fine, you can merge the PR.
 
 `git checkout master`
+
 `git merge review-hotfix` 
 
 or `git merge --no-ff review-hotfix`, but it will create one additional commit (merge branch XXX)
