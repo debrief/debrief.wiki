@@ -18,7 +18,6 @@ Replace "pecko" with your github username that you will see in your Debrief page
 
 ### 2. Clone your repository
 
-
 `cd ~` // you can use some directory
 
 `git clone git@github.com:<YOUR_USERNAME>/debrief.git`
@@ -58,7 +57,9 @@ If you want add a new Debrief feature or fix a ticket, you would start with crea
 
 You can use this command even you forget it and makes some change in your master branch (if you don't commit it).
 
-**5.2 Codding ...**
+**5.2 Coding ...**
+
+Make your code changes.
 
 **5.3 Committing**
 
