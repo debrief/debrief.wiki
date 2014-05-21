@@ -1,8 +1,8 @@
 **Requirements**
 
-    Git - http://git-scm.com/
-    account on github.com - https://github.com/
-    eclipse http://eclipse.org
+* Git - http://git-scm.com/
+* account on github.com - https://github.com/
+* eclipse http://eclipse.org
 
 In order to contribute to Debrief you should follow next steps:
 
