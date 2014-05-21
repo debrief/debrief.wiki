@@ -8,10 +8,10 @@ In order to contribute to Debrief you should follow next steps:
 
 ### 1. Forking main Debrief repository
 
-* enter https://github.com/IanMayo/debrief in your browser
-* sign-in to github
-* click the Fork button
-* you can accept defaults in the "Fork IanMayo/debrief" page and click the "Fork Repository" button
+1. enter https://github.com/IanMayo/debrief in your browser
+2. sign-in to github
+3. click the Fork button
+4. you can accept defaults in the "Fork IanMayo/debrief" page and click the "Fork Repository" button
  
 You will get your copy of the main Debrief repository with SSH URL as: git@github.com:pecko/debrief.git
 Replace "pecko" with your github username that you will see in your Debrief page (git@github.com:<YOUR_USERNAME>/debrief.git)
