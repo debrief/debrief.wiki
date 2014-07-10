@@ -79,7 +79,7 @@ Making a formal build consists of these steps:
 * update the about.mappings in org.mwc.debrief.core
 * run the Maven update POM task
 * run the Maven build task
-* create a git tag on the version: Stable_20140430_290
+* create a git tag on the version: Stable_20140430_3.0.290
 * burn the build to a CD for up the hill, include the date and version number on the CD
 * rename the built zip files to include today's date
 * upload the zip files one at a time to SourceForge
