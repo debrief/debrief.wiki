@@ -81,8 +81,6 @@ Making a formal build consists of these steps:
 * run the Maven build task
 * create a git tag on the version: Stable_20140430_3.0.290
 * burn the build to a CD for up the hill, include the date and version number on the CD
-* rename the built zip files to include today's date
-* upload the zip files one at a time to SourceForge
 * produce a new release on github:
     * from the releases page, click on *Draft a new release*
     * put the date & version number in as the version
