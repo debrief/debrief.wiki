@@ -77,6 +77,7 @@ Making a formal build consists of these steps:
 * also update the combined.feature files if any of their plugins were updated
 * update the product version in org.mwc.product
 * update the about.mappings in org.mwc.debrief.core
+* run the Maven test suite  (mvn clean verify)
 * run the Maven update POM task
 * run the Maven build task
 * create a git tag on the version: Stable_20140430_3.0.290
