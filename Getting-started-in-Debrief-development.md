@@ -10,7 +10,7 @@
 ## Get Debrief
 
 * Now select File/Import and find Git/Projects from Git
-* If you've been given your own repository, please use that. If not, here's a read-only URL for the master: https://github.com/IanMayo/debrief
+* If you've been given your own repository, please use that. If not, here's a read-only URL for the master: https://github.com/debrief/debrief
 * Now clone the repository to your machine
 * 'master' is the working branch to clone  (correction - in Jan 2012 we're using BR_4000)
 * The clone will take a while, there are probably a couple of hundred Meg in there
