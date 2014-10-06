@@ -1,6 +1,6 @@
 ## Setup your environment
 
-* You'll need an 3.x version of Eclipse IDE for Java EE Developers. Download and install it
+* You'll need an 3.8.2 version of Eclipse IDE for Java EE Developers. Download and install it
 * Open Eclipse
 * Create a suitable workspace
 * You now need to install E-Git. Go to Help/Install New Software, search for "git". There will be a long pause, then you'll be able to download it.
