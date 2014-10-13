@@ -99,3 +99,26 @@ Making a formal build consists of these steps:
 * Location:   ` /Volumes/Sys_Slow/NoBackup/Downloads/apache-maven-3.0.5/bin/mvn`
 * Working Directory: ` /Users/ian/git/deb_38_trial/`
 * Arguments:  ` clean verify -DskipTests`
+
+## License Header
+
+The following header will be included at the top of each Java file created for the Debrief project.  We won't insert this into any Third Party sources included in the project:
+
+````
+/*
+ *    Debrief - the Open Source Maritime Analysis Application
+ *    http://debrief.info
+ *
+ *    (C) 2000-2014, PlanetMayo Ltd
+ *
+ *    This library is free software; you can redistribute it and/or
+ *    modify it under the terms of the GNU Lesser General Public
+ *    License as published by the Free Software Foundation;
+ *    version 2.1 of the License.
+ *
+ *    This library is distributed in the hope that it will be useful,
+ *    but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ *    Lesser General Public License for more details.
+ */
+````
