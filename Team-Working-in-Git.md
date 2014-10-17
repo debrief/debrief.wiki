@@ -4,6 +4,9 @@
 * account on github.com - https://github.com/
 * eclipse http://eclipse.org
 
+Here's a glossy description of how we use Git & GitHub:
+https://guides.github.com/introduction/flow/index.html
+
 In order to contribute to Debrief you should follow next steps:
 
 ### 1. Forking main Debrief repository
