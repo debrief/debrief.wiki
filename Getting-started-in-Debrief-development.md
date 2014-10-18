@@ -75,6 +75,7 @@ Making a formal build consists of these steps:
 * SourceTree will show the deltas over that period
 * for each Plugin in the listing, increment the META-INF version number
 * also update the combined.feature files if any of their plugins were updated
+* if cheat-sheets have changed, use Oxygen to generate a new Tutorial.pdf. You will have to move it from cheat_sheets/dita/out into combined.feature/root_installs
 * update the product version in org.mwc.product
 * update the about.mappings in org.mwc.debrief.core
 * run the Maven test suite  (mvn clean verify)
