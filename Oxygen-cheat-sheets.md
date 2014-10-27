@@ -14,3 +14,8 @@ But, we have got it working in Oxygen.  Here are John's steps to do the transfor
 * edit the scenario by adding a new Parameter: ````transtype```` with value of ````debrief````
 
 You can then run the job, and the PDF will open. The PDF
+
+## Formatting tricks to support print or screen
+
+* **Just print** - put the text into an ````<i>just print here<i>````
+* **Just screen** - surround the text with ````<i>NoPrint</i>just screen text here<i>NoPrint</i>````
