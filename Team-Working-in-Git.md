@@ -11,10 +11,10 @@ In order to contribute to Debrief you should follow next steps:
 
 ### 1. Forking main Debrief repository
 
-1. enter https://github.com/IanMayo/debrief in your browser
+1. enter https://github.com/debrief/debrief in your browser
 2. sign-in to github
 3. click the Fork button
-4. you can accept defaults in the "Fork IanMayo/debrief" page and click the "Fork Repository" button
+4. you can accept defaults in the "Fork debrief/debrief" page and click the "Fork Repository" button
  
 You will get your copy of the main Debrief repository with SSH URL as: git@github.com:pecko/debrief.git
 Replace "pecko" with your github username that you will see in your Debrief page (git@github.com:<YOUR_USERNAME>/debrief.git)
@@ -33,11 +33,11 @@ Notice: it is your repository containing your username in the URL.
 
 This step is obliged in order to sync your repository with main debrief repository
 
-`git remote add upstream git@github.com:IanMayo/debrief.git`
+`git remote add upstream git@github.com:debrief/debrief.git`
 
 The upstream reference is usual, but you can select some other valid reference.
 
-Notice: You enter the URL of main repository here containing IanMayo, but not your username.
+Notice: You enter the URL of main repository here containing debrief, but not your username.
 
 ### 4. Fetch upstream repository
 
@@ -95,7 +95,7 @@ If there is a conflict you have to fix it.
 ### 6. Creating the PR
 
     go to on your github Debrief page and select Pull Request
-    select your branch and main repository branch (usually IanMayo/debrief)
+    select your branch and main repository branch (usually debrief/debrief)
     click Create Pull Request
 
 
