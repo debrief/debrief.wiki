@@ -75,7 +75,7 @@ Making a formal build consists of these steps:
 * SourceTree will show the deltas over that period
 * for each Plugin in the listing, increment the META-INF version number
 * also update the combined.feature files if any of their plugins were updated
-* if cheat-sheets have changed, use Oxygen to generate a new Tutorial.pdf. You will have to move it from cheat_sheets/dita/out into combined.feature/root_installs
+* if cheat-sheets have changed, use Oxygen to generate a new Tutorial.pdf. You will have to move it from cheat_sheets/dita/out into combined.feature/root_installs.  Alternatively, run the **cheat_transform.xml** Ant task in org.mwc.debrief.help. This build step hasn't been included in the Travis build yet, because we've struggled to create the correct Travis hosting environment so far.
 * if the user guide has substantially changed, regenerate the online help. Open the "Transformation Scenarios" dialog in Oxygen, then right-click on an entry in the top-list and select "Import scenarios".  The **Debrief Webhelp" scenario will be imported. Run it, then ftp the results to the website.
 * update the product version in org.mwc.product
 * update the about.mappings in org.mwc.debrief.core
