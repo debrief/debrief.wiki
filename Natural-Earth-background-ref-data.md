@@ -42,7 +42,7 @@ The Natural Earth (NE) dataset provides vector data in 3 different resolutions.
 ## Architecture
 The following diagram shows the data-structures we’ll use, plus how the set of rendering preferences are collated.
   
-![data structures](https://docs.google.com/drawings/d/1fScXHPt6olrsv3P4q2U737EkNxxdi9H73GmifN4ZF-A/pub?w=1269&h=472)
+![data structures](https://docs.google.com/drawings/d/1fScXHPt6olrsv3P4q2U737EkNxxdi9H73GmifN4ZF-A/pub?w=1469&h=672)
 
 
 ## Managing NE data
