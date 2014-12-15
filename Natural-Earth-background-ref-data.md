@@ -40,10 +40,12 @@ The Natural Earth (NE) dataset provides vector data in 3 different resolutions.
 
 
 ## Architecture
-The following diagram shows the data-structures we’ll use, plus how the set of rendering preferences are collated.
+The following diagram shows the data-structures we’ll use:
   
 ![data structures](https://docs.google.com/drawings/d/1fScXHPt6olrsv3P4q2U737EkNxxdi9H73GmifN4ZF-A/pub?w=1469&h=672)
 
+The following diagram shows the various NE related processes:
+![flows](https://docs.google.com/drawings/d/1NuhPaV5e5R0UKb8nf__dpkexMN8CwC2nJEk1eiLYDWQ/pub?w=1357&h=914)
 
 ## Managing NE data
 Debrief already reads and parses Natural Earth data, here:
