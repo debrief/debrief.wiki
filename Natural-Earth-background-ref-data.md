@@ -47,6 +47,8 @@ The following diagram shows the data-structures we’ll use:
 The following diagram shows the various NE related processes:
 ![flows](https://docs.google.com/drawings/d/1NuhPaV5e5R0UKb8nf__dpkexMN8CwC2nJEk1eiLYDWQ/pub?w=1357&h=914)
 
+Here is how users interact with styles from the Outline view:
+![Outline view](https://docs.google.com/drawings/d/136mmcuJkV1-B8v4B4TePhdrKI1CkEjfG_AWcf3A2UE8/pub?w=932&h=771)
 
 ## NE Preferences dialog
 Here is a mockup for the preferences dialog:
