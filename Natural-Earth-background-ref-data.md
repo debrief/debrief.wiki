@@ -47,10 +47,14 @@ The following diagram shows the data-structures we’ll use:
 The following diagram shows the various NE related processes:
 ![flows](https://docs.google.com/drawings/d/1NuhPaV5e5R0UKb8nf__dpkexMN8CwC2nJEk1eiLYDWQ/pub?w=1357&h=914)
 
+
+## NE Preferences dialog
+Here is a mockup for the preferences dialog:
+![Prefs page](https://docs.google.com/drawings/d/1ze9_YA5aqpRpczSPp1k2EwvT019JD8JrnbK-2vHlKHk/pub?w=1302&h=775)
+
 ## Managing NE data
 Debrief already reads and parses Natural Earth data, here:
 https://github.com/debrief/debrief/blob/d5d40393e2cbd4a6f64c2ab0ba7099aff329c46f/org.mwc.cmap.gt2Plot/src/org/mwc/cmap/gt2plot/data/WorldImageLayer.java#L172
-
 
 But, Debrief only currently extracts (and plots) geometries (shapes) and name.  To support this more advanced processing, we’ll have to know how to extract empty and filled polygons, and use a range of other metadata from the files.
 
