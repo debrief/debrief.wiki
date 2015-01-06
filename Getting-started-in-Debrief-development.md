@@ -82,13 +82,12 @@ Making a formal build consists of these steps:
 * run the Maven test suite  (mvn clean verify)
 * run the Maven update POM task
 * run the Maven build task
-* create a git tag on the version: Stable_20140430_3.0.290
-* burn the build to a CD for up the hill, include the date and version number on the CD
+* once the release branch is merged into Master, create a git tag on the master branch: Stable_20140430_3.0.290
 * produce a new release on github:
     * from the releases page, click on *Draft a new release*
     * put the date & version number in as the version
     * go through the commits since the last stable release, listing the changes
-    * drag in compiled versions
+    * download Win32 version & burn the build to a CD for main customers, include the date and version number on the CD
 
 ## Maven Tasks as Eclipse external task
 
