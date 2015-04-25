@@ -1,7 +1,7 @@
 Here's a list of ideas for blog articles
 
 ## Themes
-1. Obtaining & preparing data
+1. [Obtaining & preparing data](#obtaining--preparing-data)
 2. Formatting data
 3. XY Plotting
 4. Sensor analysis
