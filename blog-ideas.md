@@ -1,0 +1,25 @@
+Here's a list of ideas for blog articles
+
+## Themes
+1. Obtaining & preparing data
+2. Formatting data
+3. XY Plotting
+4. Sensor analysis
+
+## Obtaining & preparing data
+* Where to get sample track data (AIS)
+* Where to get background GeoTiffs/World files
+* How to transform textual data into REP format using MS Excel
+* Grooming sensor and position data with Grid Editor
+* Manual & automatic jump removal
+
+## Formatting data
+* Attractive use of labels, symbols, arrows
+* Label placement for easy reading
+
+## XY Plotting
+* Waterfall bearing displays (incl time-sync)
+
+## Sensor Analysis
+* Measured vs Observed track comparison
+
