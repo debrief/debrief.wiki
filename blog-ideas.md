@@ -3,7 +3,7 @@ Here's a list of ideas for blog articles
 ## Themes
 1. [Obtaining & preparing data](#obtaining--preparing-data)
 2. Formatting data
-3. XY Plotting
+3. [XY Plotting](xy-plotting)
 4. [Sensor analysis](#sensor-analysis)
 
 ## Obtaining & preparing data
