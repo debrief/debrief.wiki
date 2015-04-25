@@ -1,4 +1,7 @@
-Here's a list of ideas for blog articles
+## Purpose
+* Getting started guidance for new users
+* Improve skills for existing users
+* Discuss what Debrief does, to bring potential users to the site/app (SEO)
 
 ## Themes
 1. [Obtaining & preparing data](#obtaining--preparing-data)
