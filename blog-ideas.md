@@ -5,6 +5,7 @@ Here's a list of ideas for blog articles
 2. [Formatting data](#formatting-data)
 3. [XY Plotting](#xy-plotting)
 4. [Sensor analysis](#sensor-analysis)
+5. [Other analysis](#other-analysis]
 
 ## Obtaining & preparing data
 * Where to get sample track data (AIS)
@@ -23,3 +24,5 @@ Here's a list of ideas for blog articles
 ## Sensor Analysis
 * Measured vs Observed track comparison
 
+## Other analysis
+* Moving data to MS Excel
