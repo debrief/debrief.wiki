@@ -4,7 +4,7 @@ Here's a list of ideas for blog articles
 1. [Obtaining & preparing data](#obtaining--preparing-data)
 2. Formatting data
 3. XY Plotting
-4. Sensor analysis
+4. [Sensor analysis](#sensor-analysis)
 
 ## Obtaining & preparing data
 * Where to get sample track data (AIS)
