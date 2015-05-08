@@ -13,13 +13,15 @@
 ## Obtaining & preparing data
 * Where to get sample track data (AIS)
 * Where to get background GeoTiffs/World files
-* How to transform textual data into REP format using MS Excel
+* How to transform a range of textual data types into REP format using MS Excel
 * Grooming sensor and position data with Grid Editor
 * Manual & automatic jump removal
+* using a simple rule in Excel to draw a sensor arc that changes as a function of RoT or speed
 
 ## Formatting data
 * Attractive use of labels, symbols, arrows
 * Label placement for easy reading
+* Annotating a plot - drawing on notams for example
 
 ## XY Plotting
 * Waterfall bearing displays (incl time-sync)
@@ -29,3 +31,5 @@
 
 ## Other analysis
 * Moving data to MS Excel
+* Importing various types of GeoTiff
+* display high volumes of narrative data from a model
