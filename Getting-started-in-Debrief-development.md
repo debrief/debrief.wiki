@@ -41,6 +41,7 @@ Once the cheat-sheets are complete, you're a qualified Debrief user ;-)  You're 
 
 ## Performing a release
 * Install Apache Maven version 3.0.x ( from http://maven.apache.org/download.cgi). Currently (Oct 2013),  Maven 3.1 doesn't work because of bughttps://bugs.eclipse.org/bugs/show_bug.cgi?id=406056.
+* Install Ant 1.9.4 (Ant 1.9.3 will not handle the DITA transform for the cheat sheets)
 * Note for Ian: until Maven 3.1 works, use this command line call:  `~/Downloads/apache-maven-3.0.5/bin/mvn clean verify -DskipTests`
 * clone Debrief git repository
 * call:  `mvn clean verify` or `mvn clean verify -DskipTests`
