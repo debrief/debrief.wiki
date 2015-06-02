@@ -14,6 +14,9 @@
 * Where to get sample track data (AIS)
 * Where to get background GeoTiffs/World files
 * How to transform a range of textual data types into REP format using MS Excel
+    * worksheet functions
+    * User Defined Function to transform whole row
+    * Excel functions to dynamically enter data (like a narrative)
 * Grooming sensor and position data with Grid Editor
 * Manual & automatic jump removal
 * using a simple rule in Excel to draw a sensor arc that changes as a function of RoT or speed
