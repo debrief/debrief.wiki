@@ -25,7 +25,7 @@
 * Attractive use of labels, symbols, arrows
 * Label placement for easy reading
 * Annotating a plot - drawing on notams for example
-* Use dynamic annotations to show show a dynamic exercise grid (#1256)[https://github.com/debrief/debrief/issues/1256]
+* Use dynamic annotations to show show a dynamic exercise grid [#1256](https://github.com/debrief/debrief/issues/1256)
 
 ## XY Plotting
 * Waterfall bearing displays (incl time-sync)
