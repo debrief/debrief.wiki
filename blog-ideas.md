@@ -2,6 +2,7 @@
 * Getting started guidance for new users
 * Improve skills for existing users
 * Discuss what Debrief does, to bring potential users to the site/app (SEO)
+* Encourage new users to commit to installing & running the tutorial
 
 ## Themes
 1. [Obtaining & preparing data](#obtaining--preparing-data)
@@ -9,6 +10,7 @@
 3. [XY Plotting](#xy-plotting)
 4. [Sensor analysis](#sensor-analysis)
 5. [Other analysis](#other-analysis)
+6. [Other maintenance](#other-maintenance)
 
 ## Obtaining & preparing data
 * Where to get sample track data (AIS)
@@ -37,3 +39,8 @@
 * Moving data to MS Excel
 * Importing various types of GeoTiff
 * display high volumes of narrative data from a model
+
+## Other maintenance
+* Moving from easy install to normal install
+* Shared installation software, plus user settings
+
