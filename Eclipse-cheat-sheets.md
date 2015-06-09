@@ -24,7 +24,7 @@ A separate pair of schemas, for cheat sheets and composite cheat sheets are pres
 When delivered from within Debrief, the cheat sheets do not render text marked with HTML italic (````<i>````) markers.  So, we use two different strategies to support our different outputs.
 
 ### Content for online only
-Use a pair of ````<i>NoPrint</i>```` snippets to *book-end* the bounds of the content that is for print only: 
+Use a pair of ````<i>NoPrint</i>```` snippets to *book-end* the bounds of the content that is only to be delivered in online training: 
 ````
 <i>NoPrint</i>
 (click on the Help icon above)
