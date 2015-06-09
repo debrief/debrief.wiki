@@ -5,6 +5,7 @@
 * [Git best practices for happy team working](Team-Working-in-Git).
 * [Configuring cheat-sheet PDF transform in Oxygen](Oxygen-cheat-sheets)
 * [Editing Eclipse cheat sheets](Eclipse-cheat-sheets)
+* [Reporting software problems](Reporting-software-problems)
 
 ### Management
 * [Waffle.io](https://waffle.io/ianmayo/debrief)  (ready/in progress scheduling)
