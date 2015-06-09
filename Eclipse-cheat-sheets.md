@@ -36,8 +36,28 @@ Denote text for print only within a standard ````<i>I am for print only</i>```` 
 <i>Read the <b>Time Control</b> section of the Debrief User Guide</i>
 ````
 
-## Producing printed cheat sheets
+## Transforming printed cheat sheets
 
 Nothing needs to be done to prepare the cheat sheets for being run from within Debrief.  The pdf printable versions need to be run through a transform.  The transform converts them first to DITA, then to PDF.
 
 This transform has been automated from within a Maven build task.  The build task is loosely described in the [Maven Collate documents](Getting-started-in-Debrief-development#maven-collate-documents) part of the **Getting started in Debrief development** wiki page.
+
+## Obtaining an editable set of cheat sheets
+
+For the software developer, it's convenient that the user documentation is in the software repo - so that its possible to submit changed software plus the changed guidance that relate to that software.
+
+For the technical author, this is a pain - since it involves downloading a much larger repo.
+
+Sorry.
+
+Anyway, here are the steps:
+1. Register with GitHub
+2. Download a GitHub client for your PC (SourceTree is a great free app for PC & Mac). GitHub also provides it's own client (also free for PC & Mac).  
+3. Login to GitHub, navigate to the Debrief repo (https://github.com/debrief/debrief), and click on **Fork**. This will create your own copy of the Debrief repo.
+4. Open your GitHub client, and clone your copy of Debrief to your own machine.
+5. Use your GitHub client to create a *Branch* in your repo copy
+6. Work on your own copy of the sources (guidance is in *org.mwc.debrief.help*)
+7. Use your GitHub client to commit your changes
+8. Use your GitHub client, or navigate to your cloned Debrief repo page, and "Create a Pull Request".
+9. From your GitHub repo site, using your web browser, detail the changes in this Pull Request - then "Confirm Pull Request"
+10. Wait for the Pull Request to be *merged* into the master.
