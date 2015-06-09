@@ -17,6 +17,7 @@ This series of articles give an introduction to the concept of Eclipse cheat she
 * [Cheat sheet authoring guidelines](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/ua_cheatsheet.htm)
 * [Cheat sheet schema](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/ua_cheatsheet.htm)
 
+A separate pair of schemas, for cheat sheets and composite cheat sheets are present in the repo in [this](https://github.com/debrief/debrief/tree/master/org.mwc.debrief.help/cheat_sheets) folder, though they aren't official.
 
 ## Custom markup
 
