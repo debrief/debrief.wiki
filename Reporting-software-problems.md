@@ -29,4 +29,5 @@ On occasion the developers may ask for a copy of Debrief's error log.  Do this a
 1. With Debrief open, select **Window**/**Show View**/**Error log**
 ![Error view](http://i.imgur.com/K68hTDU.png)
 (note - the view may be a different size, but will contain similar content).
+
 2. At the top-right of the Error View will be a small toolbar of icons. Click on the button named "Export log" (it's probably the first button).  Then save the content to a *.log file.  GitHub issues don't allow text files to be attached, so navigate to **pastebin.com**, paste the text into the empty text area, submit the page, then add the pastebin URL (something like ````http://pastebin.com/k6LqZsEH````).
