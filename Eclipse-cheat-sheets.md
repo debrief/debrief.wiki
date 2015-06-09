@@ -32,7 +32,7 @@ Use a pair of ````<i>NoPrint</i>```` snippets to *book-end* the bounds of the co
 ### Content for print only
 Denote text for print only within a standard ````<i>I am for print only</i>```` italics markup block:
 ````
-<i>Have a read of the <b>Controlling Time</b> section of the Debrief User Guide</i>
+<i>Read the <b>Time Control</b> section of the Debrief User Guide</i>
 ````
 
 ## Producing printed cheat sheets
