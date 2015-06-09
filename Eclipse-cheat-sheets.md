@@ -39,4 +39,4 @@ Denote text for print only within a standard ````<i>I am for print only</i>```` 
 
 Nothing needs to be done to prepare the cheat sheets for being run from within Debrief.  The pdf printable versions need to be run through a transform.  The transform converts them first to DITA, then to PDF.
 
-This transform has been automated from within a Maven build task.  The build task is loosely described in the [Getting started in Debrief development](Getting-started-in-Debrief-development#maven-collate-documents) wiki page.
+This transform has been automated from within a Maven build task.  The build task is loosely described in the [Maven Collate documents](Getting-started-in-Debrief-development#maven-collate-documents) part of the **Getting started in Debrief development** wiki page.
