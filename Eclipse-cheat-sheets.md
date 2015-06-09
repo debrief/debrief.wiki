@@ -1,4 +1,4 @@
-## Debrief cheat sheets
+## Cheat sheets in Debrief
 Debrief uses cheat sheets as a means of users being able to self-teach with the application.  This mechanism suits users that work at a machine without an Internet connection, or one without speaks.  The cheat sheets are also integrated with Debrief, so that if a user has a working copy of Debrief, then he/she can teach himself what to do (which is suited for an analyst being metaphorically parachuted into an exercise at sea, without the opportunity for direct support).
 
 The same set of content is delivered in two mediums: 
