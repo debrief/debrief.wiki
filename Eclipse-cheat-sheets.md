@@ -56,7 +56,7 @@ Anyway, here are the steps:
 3. Login to GitHub, navigate to the Debrief repo (https://github.com/debrief/debrief), and click on **Fork**. This will create your own copy of the Debrief repo.
 4. Open your GitHub client, and clone your copy of Debrief to your own machine.
 5. Use your GitHub client to create a *Branch* in your repo copy
-6. Work on your own copy of the sources (guidance is in *org.mwc.debrief.help*)
+6. Work on your own copy of the sources (guidance is in *org.mwc.debrief.help/cheat_sheets*)
 7. Use your GitHub client to commit your changes
 8. Use your GitHub client, or navigate to your cloned Debrief repo page, and "Create a Pull Request".
 9. From your GitHub repo site, using your web browser, detail the changes in this Pull Request - then "Confirm Pull Request"
