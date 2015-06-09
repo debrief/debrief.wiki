@@ -102,6 +102,11 @@ Making a formal build consists of these steps:
 * Working Directory: ` /Users/ian/git/deb_38_trial/`
 * Arguments:  ` clean verify -DskipTests`
 
+### Maven collate documents
+* Location:   ` /Volumes/Sys_Slow/NoBackup/Downloads/apache-maven-3.0.5/bin/mvn`
+* Working Directory: ` /Users/ian/git/deb_38_trial/org.mwc.debrief.help`
+* Arguments:  ` clean verify -DskipTests`
+
 ## License Header
 
 The following header will be included at the top of each Java file created for the Debrief project.  We won't insert this into any Third Party sources included in the project:
