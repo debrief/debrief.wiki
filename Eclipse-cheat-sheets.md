@@ -20,5 +20,23 @@ This series of articles give an introduction to the concept of Eclipse cheat she
 
 ## Custom markup
 
+When delivered from within Debrief, the cheat sheets do not render text marked with HTML italic markers.  So, we use different two strategies to support our different outputs.
+
+### Content for online only
+Use a pair of ````<i>NoPrint</i>```` snippets to *book-end* the bounds of the content that is for print only: 
+````
+<i>NoPrint</i>
+(click on the Help icon above)
+<i>NoPrint</i>
+````
+### Content for print only
+Denote text for print only within a standard ````<i>I am for print only</i>```` italics markup block:
+````
+<i>Have a read of the <b>Controlling Time</b> section of the Debrief User Guide</i>
+````
 
 ## Producing printed cheat sheets
+
+Nothing needs to be done to prepare the cheat sheets for being run from within Debrief.  The pdf printable versions need to be run through a transform.  The transform converts them first to DITA, then to PDF.
+
+This transform has been automated from within a Maven build task.  The build task is loosely described in the [Getting started in Debrief development](Getting-started-in-Debrief-development#maven-collate-documents) wiki page.
