@@ -11,7 +11,7 @@ But, some content is specific to each separate medium:  computer-based guidance 
 ## Introductory articles
 This series of articles give an introduction to the concept of Eclipse cheat sheets:
 
-* [Using a cheat sheets](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-cheatsheets.htm)
+* [Using cheat sheets](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-cheatsheets.htm)
 * [Creating simple cheat sheets](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2Fua_cheatsheet_simple.htm)
 * [Creating composite cheat sheets](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2Fua_cheatsheet_composite.htm)
 * [Cheat sheet authoring guidelines](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/ua_cheatsheet.htm)
