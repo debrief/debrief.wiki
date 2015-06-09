@@ -28,3 +28,6 @@ Obviously, a picture paints a thousand words - and this is particularly relevant
 On occasion the developers may ask for a copy of Debrief's error log.  Do this as follows:
 1. With Debrief open, select **Window**/**Show View**/**Error log**
 
+![Error view](http://i.imgur.com/K68hTDU.png)
+
+(note - the view may be a different size, but will contain similar content).
