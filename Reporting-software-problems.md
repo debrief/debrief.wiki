@@ -26,6 +26,7 @@ Listing the expected and actual results removes any ambiguity in the issue being
 Obviously, a picture paints a thousand words - and this is particularly relevant in issues related to the GUI.  A video can be even more effective in explaining a sequence of events.
 
 On occasion the developers may ask for a copy of Debrief's error log.  Do this as follows:
+
 1. With Debrief open, select **Window**/**Show View**/**Error log**
 ![Error view](http://i.imgur.com/K68hTDU.png)
 (note - the view may be a different size, but will contain similar content).
