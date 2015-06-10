@@ -23,8 +23,11 @@ These steps are very valuable in allowing the developer to reproduce the problem
 Listing the expected and actual results removes any ambiguity in the issue being reported.
 
 ### Attachments
+
+#### Video
 Obviously, a picture paints a thousand words - and this is particularly relevant in issues related to the GUI.  A video can be even more effective in explaining a sequence of events.
 
+#### Error Log
 On occasion the developers may ask for a copy of Debrief's error log.  Do this as follows:
 
 1. With Debrief open, select **Window**/**Show View**/**Error log**
