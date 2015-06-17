@@ -51,6 +51,7 @@ For the technical author, this is a pain - since it involves downloading a much 
 Sorry.
 
 Anyway, here are the steps:
+
 1. Register with GitHub
 2. Download a GitHub client for your PC (SourceTree is a great free app for PC & Mac). GitHub also provides it's own client (also free for PC & Mac).  
 3. Login to GitHub, navigate to the Debrief repo (https://github.com/debrief/debrief), and click on **Fork**. This will create your own copy of the Debrief repo.
