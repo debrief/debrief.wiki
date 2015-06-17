@@ -13,7 +13,7 @@
 6. [Other maintenance](#other-maintenance)
 
 ## Obtaining & preparing data
-* Where to get sample track data (AIS)
+* Where to get sample track data (AIS) [more here](blog-getting-track-data)
 * Where to get background GeoTiffs/World files
 * How to transform a range of textual data types into REP format using MS Excel
     * worksheet functions
