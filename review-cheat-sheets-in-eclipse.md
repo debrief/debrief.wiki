@@ -28,6 +28,18 @@ Here are the steps to take to review cheat sheets in the Computer Based Training
 2. Expand the project titled *org.mwc.debrief.help*
 3. The cheat sheets are in there, in a folder titled *cheat_sheets*
 ![Cheat sheets](images/CheatSheetFolder.png)
+4. Now expand a folder, to view the cheat sheets inside
+5. There is a custom editor for cheat sheets, or Eclipse's normal XML editor may be used.
+6. Right-click on a cheat sheet, and select *Open with*:
+![Open with menu](images/RightMenu.png)
+7. For a plain cheat sheet, you will be offered a **Simple cheat sheet editor**.
+8. But, for a composite cheat sheet (one that collates a collection of cheat sheets) you will be offered the **Composite cheat sheet editor** (as in the above screenshot).  Here is the editor:
+![Composite editor](images/CompositeEditor.png)
+9. There's Internet guidance on how to use this editor, but the *crux* is that from the composite editor you can click on **Preview** and the cheat sheet will open in a view within the editor:
+![Preview pane](images/PreviewPane.png)
+
+
+
 
 
 
