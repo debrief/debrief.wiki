@@ -6,4 +6,4 @@ Here are the steps to take to review cheat sheets in the Computer Based Training
 3. Clone the Debrief repo to your machine using your Git client
 4. Open Eclipse. 
 5. From the "Welcome" screen, select "Workbench"
-![welcome_screen](images/WelcomeScreen)
+![welcome_screen](images/WelcomeScreen.png)
