@@ -38,8 +38,7 @@ Denote text for print only within a standard ````<i>I am for print only</i>```` 
 
 ## Reviewing online version of cheat sheets
 
-[Pending - Ian to insert]
-
+See [here](review-cheat-sheets-in-eclipse) for how to review the cheat sheets from within Eclipse.
 ## Transforming printed cheat sheets
 
 Nothing needs to be done to prepare the cheat sheets for being run from within Debrief.  The pdf printable versions need to be run through a transform.  The transform converts them first to DITA, then to PDF.
