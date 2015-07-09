@@ -13,7 +13,7 @@
 
 ### Other
 * [Blog article ideas](blog-ideas)
-* [New release ideas](new-release-ideas)
+
 
 ## Users
 Debrief user instruction is contained in the [Debrief User Guide](http://www.debrief.info/tutorial/index.html).  Debrief itself includes a self-teach tutorial that leads new users through the breadth of the application:
