@@ -4,6 +4,9 @@
 * Discuss what Debrief does, to bring potential users to the site/app (SEO)
 * Encourage new users to commit to installing & running the tutorial
 
+# Superceded
+The list of blog articles is now maintained in a G-Drive spreadsheet
+
 ## Themes
 1. [Obtaining & preparing data](#obtaining--preparing-data)
 2. [Formatting data](#formatting-data)
