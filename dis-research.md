@@ -1,6 +1,6 @@
 ## DIS references
 * [DIS Reference Page](https://cs.gmu.edu/~white/Pages/dis.html)
-* [DIS-7 Standard (zip file)](http://www.sisostds.org/DigitalLibrary.aspx?Command=Core_Download&EntryId=41145)
+* [*enumerations and bit encoded fields* (zip file)](http://www.sisostds.org/DigitalLibrary.aspx?Command=Core_Download&EntryId=41145)
 * [Wiki page](https://en.wikipedia.org/wiki/Distributed_Interactive_Simulation)
 * [DIS Glossary & Overview (.doc)](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=8&ved=0CF0QFjAHahUKEwiq9uuCjpjJAhVDvRQKHV5lBeo&url=https%3A%2F%2Fwww.sisostds.org%2FDigitalLibrary.aspx%3FCommand%3DCore_Download%26EntryId%3D29302&usg=AFQjCNHbhiBCVmEDrTaWZBD2tFUWKg4yVw&sig2=Sbtx7u2FyLv-fhZOSy8OGg&bvm=bv.107467506,d.d24&cad=rja)
 * [links to assorted articles](http://faculty.nps.edu/brutzman/vrtp/dis-java-vrml/AnnotatedReferences.html)
@@ -30,3 +30,6 @@
 
 
 ### Simulation control messages
+
+## Questions
+* DIS standard mandates use of DR algorithm.  Entity updates only sent when entity position goes outside DR threshold (to minimise bandwidth)
