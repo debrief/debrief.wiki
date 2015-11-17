@@ -14,3 +14,19 @@
 * [JavaScript client](https://www.movesinstitute.org/2013/11/25/native-dis-in-javascript/)
 
 ## DIS messaging plan
+
+### Requirements
+* View live version of Odin simulation
+* Pause/terminate/restart Odin simulation
+* Browse available simulations (nice to have)
+* Edit Odin scenario file (nice to have)
+* Start Odin simulation running (nice to have)
+
+### Simulation entity objects / messages
+* platforms (ship, submarine, torpedo, countermeasure)
+* platform XY states (x,y,depth,course,speed)
+* platform lifecycle (create, destroy, removed)
+* platform control state (searching, classifying, switching to alternate target)
+
+
+### Simulation control messages
