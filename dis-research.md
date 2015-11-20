@@ -5,7 +5,10 @@
 * [DIS Glossary & Overview (.doc)](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=8&ved=0CF0QFjAHahUKEwiq9uuCjpjJAhVDvRQKHV5lBeo&url=https%3A%2F%2Fwww.sisostds.org%2FDigitalLibrary.aspx%3FCommand%3DCore_Download%26EntryId%3D29302&usg=AFQjCNHbhiBCVmEDrTaWZBD2tFUWKg4yVw&sig2=Sbtx7u2FyLv-fhZOSy8OGg&bvm=bv.107467506,d.d24&cad=rja)
 * [links to assorted articles](http://faculty.nps.edu/brutzman/vrtp/dis-java-vrml/AnnotatedReferences.html)
 * [Interesting AUS article on which PDUs to support](http://dspace.dsto.defence.gov.au/dspace/bitstream/1947/4071/1/DSTO-TR-1565%20PR.pdf)
-
+* DIS [JavaDoc](http://open-dis.sourceforge.net/javadoc/open-dis/docs/index.html)
+* DIS [Enumerations](http://open-dis.sourceforge.net/javadoc/disenum/docs/index.html)
+* Copy of [DIS Plain & Simple](https://docs.google.com/document/d/1iR8IiQgEydA4vZJMxuZqrjPTvAzmINfxyL8qy3mASr8/pub)
+* OpenDIS [Research Paper](http://open-dis.sourceforge.net/Propaganda_files/SisoDISPaper.pdf)
 
 ## DIS libraries
 * [OpenDIS](http://sourceforge.net/projects/open-dis/)
