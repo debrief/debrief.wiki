@@ -1,3 +1,8 @@
+## DIS Shared Understanding
+Here's a fairly broad document covering DIS.  I suggest it can used as a shared reference, and as an "anchor" to support comment-based discussions:
+* Copy of [DIS Plain & Simple](https://docs.google.com/document/d/1iR8IiQgEydA4vZJMxuZqrjPTvAzmINfxyL8qy3mASr8/edit?usp=sharing) - anyone can comment, please provide initials
+
+
 ## DIS references
 * [DIS Reference Page](https://cs.gmu.edu/~white/Pages/dis.html)
 * [*enumerations and bit encoded fields* (zip file)](http://www.sisostds.org/DigitalLibrary.aspx?Command=Core_Download&EntryId=41145)
@@ -7,8 +12,8 @@
 * [Interesting AUS article on which PDUs to support](http://dspace.dsto.defence.gov.au/dspace/bitstream/1947/4071/1/DSTO-TR-1565%20PR.pdf)
 * DIS [JavaDoc](http://open-dis.sourceforge.net/javadoc/open-dis/docs/index.html)
 * DIS [Enumerations](http://open-dis.sourceforge.net/javadoc/disenum/docs/index.html)
-* Copy of [DIS Plain & Simple](https://docs.google.com/document/d/1iR8IiQgEydA4vZJMxuZqrjPTvAzmINfxyL8qy3mASr8/pub)
 * OpenDIS [Research Paper](http://open-dis.sourceforge.net/Propaganda_files/SisoDISPaper.pdf)
+* OpenDIS [ppt presentation](http://open-dis.sourceforge.net/Propaganda_files/Open-DIS.ppt)
 
 ## DIS libraries
 * [OpenDIS](http://sourceforge.net/projects/open-dis/)
