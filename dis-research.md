@@ -31,11 +31,14 @@ Here's a fairly broad document covering DIS.  I suggest it can used as a shared 
 * Start Odin simulation running (nice to have)
 
 ### Simulation entity objects / messages
-* platforms (ship, submarine, torpedo, countermeasure)
-* platform XY states (x,y,depth,course,speed)
-* platform lifecycle (create, destroy, removed)
-* platform control state (searching, classifying, switching to alternate target)
-
+The messages from Odin are to be reflected in Debrief as follows:
+* **Dynamics** - vessel state messages (lat/long/course/speed)
+* **Tactics changes** - decisions made by participants, represented as time-stamped narrative messages
+* **Detections and track updates** - sonar detections (lines), plus target tracks (represented as a new object - a Sensor Track object that is a child of the parent sensor)
+* **Launches** (e.g. countermeasure and weapon) - creation of new tracks on the plot
+* **Communication messages** - represented as time-stamped narrative entries
+* **Detonations** - time-stamped lat/long marker shown on the plot
+* **Destructions/platform deletions** - removal of tracks from the plot
 
 ### Simulation control messages
 
