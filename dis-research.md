@@ -14,6 +14,7 @@ Here's a fairly broad document covering DIS.  I suggest it can used as a shared 
 * DIS [Enumerations](http://open-dis.sourceforge.net/javadoc/disenum/docs/index.html)
 * OpenDIS [Research Paper](http://open-dis.sourceforge.net/Propaganda_files/SisoDISPaper.pdf)
 * OpenDIS [ppt presentation](http://open-dis.sourceforge.net/Propaganda_files/Open-DIS.ppt)
+* Interesting article on [strategies for subscription types](http://wiki.flightgear.org/Distributed_Interactive_Simulation#Protocol:_Message_Types)
 
 ## DIS libraries
 * [OpenDIS](http://sourceforge.net/projects/open-dis/)
