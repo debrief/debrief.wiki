@@ -18,6 +18,7 @@
 
 ## Do first build
 
+* You may need to set your workspace setup and compiler settings to Java 1.7
 * It's worth starting with a Project/Clean... 
 * The project stores a pair of settings files for Eclipse Code Formatter and Eclipse Cleanup Preferences, these are in the top level contribs folder.  It would be wise to go into Eclipse preferences and import these two files. This will prevent unnecessary code modification caused by different curly brace settings.
 * Now open debriefng.product from org.mwc.debrief.core
