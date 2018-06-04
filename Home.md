@@ -11,6 +11,8 @@
 * [Waffle.io](https://waffle.io/ianmayo/debrief)  (ready/in progress scheduling)
 * [Huboard](https://huboard.com/IanMayo/debrief/#/milestones)  (includes milestone management)
 * Great article on collaborative [Open Source Development](collaborative-open-source)
+* Issue/Feature management:
+    * [Personas](Personas)
 
 ### Other
 * [Blog article ideas](blog-ideas)
