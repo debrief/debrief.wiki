@@ -1,3 +1,4 @@
+*Note: if I've missed anything off here, please ask - and I'll put it in*
 
 * **Vessel**: a ship or submarine
 * **Frigate**: a type of ship
