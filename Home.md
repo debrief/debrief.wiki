@@ -1,5 +1,5 @@
 ## Developers
-
+A [Glossary](glossary) of the terms used in Debrief
 ### Coding
 * [Getting onboard with Debrief](On-boarding)
 * [Get started with Debrief development](Getting-started-in-Debrief-development)
@@ -9,8 +9,6 @@
 * [Reporting software problems](Reporting-software-problems)
 
 ### Management
-* [Waffle.io](https://waffle.io/ianmayo/debrief)  (ready/in progress scheduling)
-* [Huboard](https://huboard.com/IanMayo/debrief/#/milestones)  (includes milestone management)
 * Great article on collaborative [Open Source Development](collaborative-open-source)
 * Issue/Feature management:
     * [Personas](Personas)
