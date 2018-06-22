@@ -8,3 +8,6 @@
 * **Track**: the series of fixes for a vessel
 * **Bearing**: the direction (angle) from one point to another
 * **Range**: the distance between two points
+* **Debrief**: this application
+* **ASSET**: a simulator that uses a lot of Debrief components. So many that it sits in the same repo
+* **Limpet**: a separate application that is used for bulk data analysis. Debrief uses one of it's UI components.
