@@ -1,7 +1,7 @@
 ## Developers
 
 ### Coding
-* [On-boarding](Getting onboard with Debrief)
+* [Getting onboard with Debrief](On-boarding)
 * [Get started with Debrief development](Getting-started-in-Debrief-development)
 * [Git best practices for happy team working](Team-Working-in-Git).
 * [Configuring cheat-sheet PDF transform in Oxygen](Oxygen-cheat-sheets)
