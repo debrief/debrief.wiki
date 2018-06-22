@@ -1,0 +1,9 @@
+
+Vessel: a ship or submarine
+Frigate: a type of ship
+Timestamp: a date/time combination
+Course: the direction a vessel is travelling int
+Fix: a single time-stamped status for a vessel (time, location, course, speed)
+Track: the series of fixes for a vessel
+Bearing: the direction (angle) from one point to another
+Range: the distance between two points
