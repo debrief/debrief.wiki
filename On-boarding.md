@@ -1,5 +1,9 @@
 Welcome to the team.
 
+Debrief is a desktop software application used by analysts in governments, industry, and academia around the world. They use it to replay experiments/wargames at sea involving ships, submarines and helicopters.  As with lots of domains, this domain has some specific technical language and terms.  Since the users are experts in the domain, they already understand the language - so it doesn't get explained in the software or user documentation.
+
+But, you don't understand the technical language.  So, here's a [glossary](glossary) in case you get stuck.
+
 Here are the steps to getting started in the Debrief project:
 1. Have a read of the Debrief web-site: http://debrief.info/ . (if some parts of the home page look blank, please try another browser.  That's on the to-do list)
 2. Watch the overview video: https://www.youtube.com/watch?v=1KC6adp75lw&list=PLP4kZJRsqOSXRNwotWG5p5uMLSnQ-NG4U
