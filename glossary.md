@@ -10,6 +10,8 @@
 * **Range**: the distance between two points
 * **Trial** : an experiment at sea, typically testing a new piece of exercise
 * **Exercise**: an experiment at sea, typically testing a new tactic
+* **OTG Mode**: the conventional way of building up a series of track positions, using *Over The Ground*.  The values of time/lat/long are read directly from data-file
+* **DR Mode**": an alternate way of building up a series of track positions, using *Dead Reckoning* to overcome problems in some navigation systems.  Instead of using all the Lat/Long values, we use the first Lat/Long value as our *origin*, then work out successive positions using the time interval plus the values of course and speed.
 * **Debrief**: this application
 * **ASSET**: a simulator that uses a lot of Debrief components. So many that it sits in the same repo
 * **Limpet**: a separate application that is used for bulk data analysis. Debrief uses one of it's UI components.
