@@ -18,11 +18,10 @@ Once you've done all that, you should be able to be productive on the project.
 ## Developers
 If you're going to have a developer role, then you should also follow these steps:
 * Clone the Debrief repo from GitHub
-* Open Eclipse
+* Open Eclipse Oxygen for RCP and RAP Developers
 * Create a new workspace
 * Import the app as a series of Eclipse Projects
 * Go into `org.mwc.product` project
 * Run `debrief.product`
-* If you're getting errors related to **EMFGraphics2D** then you need the Draw2D libs.  Get this by [Installing GEF plugin](https://stackoverflow.com/questions/19071448/how-to-install-gef-draw2d-source-javadoc-for-eclipse-pde).
 * It may fail to open because some plugins are missing.  Go into the **Run Configurations** dialog, then **Plugins**, then **Add Required Plug-ins**
  
