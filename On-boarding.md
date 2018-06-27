@@ -24,4 +24,7 @@ If you're going to have a developer role, then you should also follow these step
 * Go into `org.mwc.product` project
 * Run `debrief.product`
 * It may fail to open because some plugins are missing.  Go into the **Run Configurations** dialog, then **Plugins**, then **Add Required Plug-ins**
+
+### Pull requests
 * Note: we're using a git-flow style of branching, as described [here](https://nvie.com/posts/a-successful-git-branching-model/) 
+* We're going to be using Pull Requests as "tracking PRs", to allow an ongoing discussion on the code. So, please create a PR as soon as you first push your branch.
