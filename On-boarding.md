@@ -24,6 +24,7 @@ If you're going to have a developer role, then you should also follow these step
 * Go into `org.mwc.product` project
 * Run `debrief.product`
 * It may fail to open because some plugins are missing.  Go into the **Run Configurations** dialog, then **Plugins**, then **Add Required Plug-ins**
+* There's a `contribs` folder in the top level of the repo. In there are two settings files, they contain the `Eclipse Code Cleanup` settings, and the `Eclipse Java Format` settings.  You should import them into your Eclipse via the Preferences window.
 
 ### Pull requests
 * Note: we're using a git-flow style of branching, as described [here](https://nvie.com/posts/a-successful-git-branching-model/) 
