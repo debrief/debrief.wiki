@@ -22,6 +22,7 @@ Once you've done all that, you should be able to be productive on the project.
 2. You can install it from https://github.com/marketplace/zenhub. Zenhub is free for open source projects so you should be able to select free plan. 
 3. Click on get the extension button.
 4. Allow add in to your browser
+5. You should have, by now, Zenhub tab added to your github repo.
 
 ## Developers
 If you're going to have a developer role, then you should also follow these steps:
