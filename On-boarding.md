@@ -16,7 +16,11 @@ Here are the steps to getting started in the Debrief project:
 
 Once you've done all that, you should be able to be productive on the project.
 
-If you're going to be working with User Stories (issues) in this repo, then you'll probably need to add the ZenHub browser plugin - it adds some Agile/Scrum features to GitHub.  You can install it from ZenHub.com
+## Zenhub Plugin
+
+1. If you're going to be working with User Stories (issues) in this repo, then you'll probably need to add the ZenHub browser plugin - it adds some Agile/Scrum features to GitHub.  
+2. You can install it from https://github.com/marketplace/zenhub. Zenhub is free for open source projects so you should be able to select free plan. 
+3. Start Using this app on web or mobile
 
 ## Developers
 If you're going to have a developer role, then you should also follow these steps:
