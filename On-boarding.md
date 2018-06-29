@@ -15,6 +15,9 @@ Here are the steps to getting started in the Debrief project:
 5. Next work through the Debrief tutorial: http://debrief.info/library/DebriefNG_Tutorial.pdf
 
 Once you've done all that, you should be able to be productive on the project.
+
+If you're going to be working with User Stories (issues) in this repo, then you'll probably need to add the ZenHub browser plugin - it adds some Agile/Scrum features to GitHub.  You can install it from ZenHub.com
+
 ## Developers
 If you're going to have a developer role, then you should also follow these steps:
 * Fork the Debrief repo (_this one_) in GitHub
