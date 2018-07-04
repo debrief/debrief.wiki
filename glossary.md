@@ -1,5 +1,7 @@
 *Note: if I've missed anything off here, please ask - and I'll put it in*
 
+* **Debrief**: desktop workbench application used for analysis of maritime engagements
+* **Debrief-Lite**: cut-down version of Debrief, used by deployed analysts & infrequent users
 * **Vessel**: a ship or submarine
 * **Frigate**: a type of ship
 * **Timestamp**: a date/time combination
