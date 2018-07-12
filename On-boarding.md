@@ -24,6 +24,8 @@ Once you've done all that, you should be able to be productive on the project.
 4. Allow add in to your browser
 5. You should have, by now, Zenhub tab added to your github repo.
 
+![ZenHub button](https://user-images.githubusercontent.com/1108513/42617406-77be542a-85a9-11e8-8768-59167d516a2f.png)
+
 ## Developers
 If you're going to have a developer role, then you should also follow these steps:
 * Fork the Debrief repo (_this one_) in GitHub
