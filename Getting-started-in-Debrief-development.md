@@ -108,6 +108,11 @@ Making a formal build consists of these steps:
 * Working Directory: ` /Users/ian/git/deb_38_trial/org.mwc.debrief.help`
 * Arguments:  ` clean verify -DskipTests`
 
+## Building debrief-lite
+Debrief-Lite is built as part of the maven build script. Alternatively, it can be built using this ant command:
+
+`ant -f build-debrief-lite.xml` 
+
 ## License Header
 
 The following header will be included at the top of each Java file created for the Debrief project.  We won't insert this into any Third Party sources included in the project:
