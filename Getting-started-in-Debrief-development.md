@@ -113,6 +113,8 @@ Debrief-Lite is built as part of the maven build script. Alternatively, it can b
 
 `ant -f build-debrief-lite.xml` 
 
+The compiled single-file .jar file will be found in `org.mwc.debrief.legacy\dist`.
+
 ## License Header
 
 The following header will be included at the top of each Java file created for the Debrief project.  We won't insert this into any Third Party sources included in the project:
