@@ -113,6 +113,8 @@ Debrief-Lite is built as part of the maven build script. Alternatively, it can b
 
 `ant -f build-debrief-lite.xml` 
 
+**Note:** if Debrief-Lite fails to start using IDE on MACOS, use the flag setting recorded in this issue: https://github.com/debrief/debrief/issues/2997
+
 The compiled single-file .jar file will be found in `org.mwc.debrief.legacy\dist`.
 
 ## License Header
