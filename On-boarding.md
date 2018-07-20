@@ -39,4 +39,4 @@ If you're going to have a developer role, then you should also follow these step
 
 ### Pull requests
 * Note: we're using a git-flow style of branching, as described [here](https://nvie.com/posts/a-successful-git-branching-model/) 
-* We're going to be using Pull Requests as "tracking PRs", to allow an ongoing discussion on the code. So, please create a PR as soon as you first push your branch.
+* We're going to be using Pull Requests as "tracking PRs", to allow an ongoing discussion on the code. So, please create a PR as soon as you first push your branch.  This practice also means that our friend Travis (travis-ci.org) will silently run integration tests on your new code.
