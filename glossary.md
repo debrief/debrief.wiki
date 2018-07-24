@@ -10,6 +10,8 @@
 * **Track**: the series of fixes for a vessel
 * **Bearing**: the direction (angle) from one point to another
 * **Range**: the distance between two points
+* **Narrative**: a *ship's log*, a diary of events that happen during an exercise
+* **Narrative Entry**: a single event in a narrative. Will always contain date/time plus description, may also contain other metadata.
 * **Trial** : an experiment at sea, typically testing a new piece of exercise
 * **Exercise**: an experiment at sea, typically testing a new tactic
 * **OTG Mode**: the conventional way of building up a series of track positions, using *Over The Ground*.  The values of time/lat/long are read directly from data-file
