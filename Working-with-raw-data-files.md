@@ -7,7 +7,7 @@ Back in the mid-90s, when Debrief was started, we looked around for an existing 
 
 The Replay file format (.rep) included a comment marker, `;`.  As we needed to store other data types (such as sonar bearings) we introduced these new formats, each starting with a `;` character - this would mean that, if necessary they could still be read by the legacy Replay app.
 
-Have a look inside a .rep file. Right-click on `boat1.rep`, and select `Open With` ... `Text editor`.  It's just a whitespace delimited text file. Again open shapes.rep file with Text editor. It has has included so many comment markers,`;` at the starting of each lines. 
+Have a look inside a .rep file. Right-click on `boat1.rep`, and select `Open With` ... `Text editor`.  It's just a whitespace delimited text file. Again open shapes.rep file with Text editor. It has included so many comment markers,`;` at the starting of each lines. 
 
 Here is a reference for the Replay File Format, now's a good time to read some of it:
 http://www.debrief.info/tutorial/#reference.html#replay_file_format
