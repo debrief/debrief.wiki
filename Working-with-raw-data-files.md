@@ -46,7 +46,7 @@ Hold on, hold on.  Don't load the changed `tutorial.rep` yet - you'll panic.  Th
 
 Once that's done - you can load the file in the `Debrief Plot Editor`, and you should see your rectangle. In Debrief's `Outline` view you'll see that the shape has been automatically loaded into an `Annotations` folder.  Oh, and you'll see the rectangle is named according to those characters at the end of the rectangle.  
 
-Now would be a good time to change that text label to `Area of coverage`, and re-load.
+Now would be a good time to change that text label to **Area of coverage**, and re-load.
 
 Can't see the label once it's loaded?  You will if you zoom out. The default location for the label is on the left, so it was just off the visible screen.  If you right-click on the rectangle in the `Outline view` you can change the `Label Location` to `Top` - and it will appear at the top.
  
