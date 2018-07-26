@@ -22,3 +22,5 @@ A [Glossary](glossary) of the terms used in Debrief
 Debrief user instruction is contained in the [Debrief User Guide](http://www.debrief.info/tutorial/index.html).  Debrief itself includes a self-teach tutorial that leads new users through the breadth of the application:
 
 ![Debrief Cheat Sheet](http://www.debrief.info/tutorial/figures/bare_app.png)
+
+* [Working with raw data files](Working-with-raw-data-files)
