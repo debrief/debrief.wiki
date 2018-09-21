@@ -42,4 +42,5 @@ If you're going to have a developer role, then you should also follow these step
 * We're going to be using Pull Requests as "tracking PRs", to allow an ongoing discussion on the code. So, please create a PR as soon as you first push your branch.  This practice also means that our friend Travis (travis-ci.org) will silently run integration tests on your new code.
 
 ### Project settings
-* We've got a standard set of Eclipse settings for code formatting and code cleanup.  Include them in your copy of Eclipse in the `Preferences` pane by navigating to `Java > Code Style > Formatter` then importing the file from `contribs\eclipse_code_format.xml'.  Similarly, the `Java > Code Style > Clean Up` settings are in `contribs\code_cleanup_settings.xml`
+* We've got a standard set of Eclipse settings for code formatting and code cleanup.  Include them in your copy of Eclipse in the `Preferences` pane by navigating to `Java > Code Style > Formatter` then importing the file from `contribs\eclipse_code_format.xml'.  
+* Similarly, the `Java > Code Style > Clean Up` settings are in `contribs\code_cleanup_settings.xml`.  Before you commit new code, it's worth running  code clean up.  It will reduce the errors thrown by the Codacy static analysis tool that reviews PRs.
