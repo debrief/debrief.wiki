@@ -37,6 +37,19 @@ If you're going to have a developer role, then you should also follow these step
 * It may fail to open because some plugins are missing.  Go into the **Run Configurations** dialog, then **Plugins**, then **Add Required Plug-ins**
 * There's a `contribs` folder in the top level of the repo. In there are two settings files, they contain the `Eclipse Code Cleanup` settings, and the `Eclipse Java Format` settings.  You should import them into your Eclipse via the Preferences window.
 
+### Keeping busy
+Here’s a link.  It’s a view of Debrief issues in the `Current` milestone, that aren’t assigned to anyone:
+https://github.com/debrief/debrief/issues?q=is%3Aopen+is%3Aissue+milestone%3ACurrent+no%3Aassignee
+
+Each has an estimate (in days), in the blue circle.
+
+If you want a new task, and it’s not convenient to talk to me, feel free to skim down through that list and pick something off that:
+a) appears to suit your skill-set
+b) looks interesting
+c) you think you can make progress with.
+
+Once you start an issue, please assign it to yourself.
+
 ### Pull requests
 * Note: we're using a git-flow style of branching, as described [here](https://nvie.com/posts/a-successful-git-branching-model/) 
 * We're going to be using Pull Requests as "tracking PRs", to allow an ongoing discussion on the code. So, please create a PR as soon as you first push your branch.  This practice also means that our friend Travis (travis-ci.org) will silently run integration tests on your new code.
