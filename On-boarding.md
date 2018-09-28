@@ -28,14 +28,15 @@ Once you've done all that, you should be able to be productive on the project.
 
 ## Developers
 If you're going to have a developer role, then you should also follow these steps:
-* Fork the Debrief repo (_this one_) in GitHub
-* Open Eclipse Oxygen for RCP and RAP Developers
-* Create a new workspace
-* Import the app as a series of Eclipse Projects
-* Go into `org.mwc.product` project
-* Run `debrief.product`
-* It may fail to open because some plugins are missing.  Go into the **Run Configurations** dialog, then **Plugins**, then **Add Required Plug-ins**
-* There's a `contribs` folder in the top level of the repo. In there are two settings files, they contain the `Eclipse Code Cleanup` settings, and the `Eclipse Java Format` settings.  You should import them into your Eclipse via the Preferences window.
+1. Fork the Debrief repo (_this one_) in GitHub
+1. Open Eclipse Oxygen for RCP and RAP Developers
+1. Create a new workspace
+1. Import the app as a series of Eclipse Projects
+1. Go into `org.mwc.product` project
+1. Open `debrief.product`
+1. Select `Launch an Eclipse application`
+1. It may fail to open because some plugins are missing.  Go into the **Run Configurations** dialog, then **Plugins**, then **Add Required Plug-ins**
+1. There's a `contribs` folder in the top level of the repo. In there are two settings files, they contain the `Eclipse Code Cleanup` settings, and the `Eclipse Java Format` settings.  You should import them into your Eclipse via the Preferences window.
 
 ### Keeping busy
 Here’s a link.  It’s a view of Debrief issues in the `Current` milestone, that aren’t assigned to anyone:
