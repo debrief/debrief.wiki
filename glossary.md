@@ -9,6 +9,7 @@
 * **Fix**: a single time-stamped status for a vessel (time, location, course, speed)
 * **Track**: the series of fixes for a vessel
 * **Bearing**: the direction (angle) from one point to another
+* **Relative Bearing**: this is the angle measured from the way a ship is pointing.  So a point directly ahead would be zero relative bearing.  A point directly to the right of the direction of travel would be 90 degrees.  Over to the left, it could be expressed as -90, or 270 degrees.
 * **Range**: the distance between two points
 * **Narrative**: a *ship's log*, a diary of events that happen during an exercise
 * **Narrative Entry**: a single event in a narrative. Will always contain date/time plus description, may also contain other metadata.
