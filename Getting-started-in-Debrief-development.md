@@ -1,4 +1,4 @@
-Note: the content of this page has largely been superceded by the new [On-boarding](On-boarding) page.
+**Note:** the content of this page has largely been superceded by the new [On-boarding](On-boarding) page.
 
 ## Setup your environment
 
