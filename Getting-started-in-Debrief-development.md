@@ -1,3 +1,5 @@
+Note: the content of this page has largely been superceded by the new [On-boarding](On-boarding) page.
+
 ## Setup your environment
 
 * You'll need an 3.8.2 version of Eclipse IDE for Java EE Developers. Download and install it
