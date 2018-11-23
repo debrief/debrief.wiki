@@ -54,6 +54,7 @@ Once you start an issue, please assign it to yourself.
 ### Pull requests
 * Note: we're using a git-flow style of branching, as described [here](https://nvie.com/posts/a-successful-git-branching-model/) 
 * We're going to be using Pull Requests as "tracking PRs", to allow an ongoing discussion on the code. So, please create a PR as soon as you first push your branch.  This practice also means that our friend Travis (travis-ci.org) will silently run integration tests on your new code.
+* We tie Pull Requests closely to Issues. So, if the Pull Request completely satisfies an Issue, includes `Fixes #1234` in the PR description/comment field. This will then link the two entities.  Then, when the PR is closed, GitHub will also close the Issue, including an updated link to the PR.   But, if the PR doesn't completely satisfy the issue, just use `Supports #1234` in the description/comment field.  This will prevent the Issue from being closed as the PR is closed, but still links them together.  More details [here](https://blog.github.com/2013-05-14-closing-issues-via-pull-requests/)
 
 ### Project settings
 * We've got a standard set of Eclipse settings for code formatting and code cleanup.  Include them in your copy of Eclipse in the `Preferences` pane by navigating to `Java > Code Style > Formatter` then importing the file from `contribs\eclipse_code_format.xml`.  
