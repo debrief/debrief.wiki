@@ -41,6 +41,10 @@ Note: normal Debrief users start the tutorial from an installed copy of Debrief.
 
 Once the cheat-sheets are complete, you're a qualified Debrief user ;-)  You're now ready to become a Debrief developer.
 
+## [Building Debrief Lite](#building_d_lite)
+
+* Go into `org.mwc.debrieflite`
+* Run `ant clean dist`
 
 ##   [Performing a release](#performing_a_release)
 * Install Apache Maven version 3.0.x ( from http://maven.apache.org/download.cgi). Currently (Oct 2013),  Maven 3.1 doesn't work because of bughttps://bugs.eclipse.org/bugs/show_bug.cgi?id=406056.
