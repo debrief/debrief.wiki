@@ -43,7 +43,7 @@ Once the cheat-sheets are complete, you're a qualified Debrief user ;-)  You're 
 
 ## [Building Debrief Lite](#building_d_lite)
 
-* Go into `org.mwc.debrieflite`
+* Go into `org.mwc.debrief.lite`
 * Run `ant clean dist`
 
 ##   [Performing a release](#performing_a_release)
