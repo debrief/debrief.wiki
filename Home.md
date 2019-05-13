@@ -7,6 +7,7 @@ A [Glossary](glossary) of the terms used in Debrief
 * [Configuring cheat-sheet PDF transform in Oxygen](Oxygen-cheat-sheets)
 * [Editing Eclipse cheat sheets](Eclipse-cheat-sheets)
 * [Reporting software problems](Reporting-software-problems)
+* [Trouble-shooting MSI build problems](Troubleshoot-MSI-build)
 
 ### Management
 * Great article on collaborative [Open Source Development](collaborative-open-source)
