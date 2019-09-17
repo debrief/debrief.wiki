@@ -17,6 +17,7 @@ A [Glossary](glossary) of the terms used in Debrief
 ### Other
 * [Blog article ideas](blog-ideas)
 * [Steps towards DIS](dis-research)
+* [Bearings only analysis phenomena](bearings-only-indicator)
 
 
 ## Users
