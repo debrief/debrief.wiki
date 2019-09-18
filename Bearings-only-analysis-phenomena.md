@@ -15,5 +15,7 @@ The candidate solution has to be dragged around a little to get the exaggerated 
 
 Here's what I _think_ is the reason.  When we turn, we carry on producing valid bearing lines to the contact - so the measured bearings continue to loosely match the calculated bearing.  But, when the target turns, the measured bearings no longer match the calculated ones.
 
+Aah, I _think_ I've now spotted something else. As the track plot indicates, in this scenario ownship makes very slow turns, whereas the subject vessel takes much sharper turns.  Maybe that's why the subject zigs are more prominent.
+
 Here's a recording of the dynamic behaviour of the error lines as the candidate solution is adjusted.  I can't immediately see how to optimise the exaggeration of the errors, it feels like trial and error:
 https://www.youtube.com/watch?v=3KFGrQv32To&feature=youtu.be
